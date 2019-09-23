@@ -1,5 +1,3 @@
-# Breaking the Circuit Size Barrier for Secure Computation Under DDH∗ - Implementation
-
 ## Authors
 **Adviser: Anat Paskin-Cherniavsky**  
 * **Adi Achwal** - *Homomorphic Encryption* - [Profile](https://github.com/adiachwal122)
